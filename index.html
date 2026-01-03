@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nikhil Maharana - Portfolio</title>
+    <style>
+      
+      :root {
+        --accent: #7c3aed; /* Purple */
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom right, #f3f4f6, #ffffff);
+        color: #1f2937;
+      }
+
+      section {
+        padding: 4rem 1.5rem;
+        text-align: center;
+      }
+
+      .hero {
+        min-height: 100vh;
+        background: linear-gradient(to bottom right, #c7d2fe, #e9d5ff, #fbcfe8);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+      }
+
+      .profile-img {
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 1.5rem;
+        border: 4px solid #d8b4fe;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      }
+
+      .title {
+        font-size: 3rem;
+        font-weight: bold;
+        color: #7c3aed;
+        animation: slideInDown 1s ease-out;
+      }
+
+      .typewriter h1 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        overflow: hidden;
+        border-right: .15em solid var(--accent);
+        white-space: nowrap;
+        animation: typing 4s steps(30, end) 1 normal both;
+        margin-top: 1rem;
+      }
+
+      p.description {
+        margin-top: 1rem;
+        max-width: 600px;
+        font-weight: 300;
+        font-size: 1rem;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      h2 {
+        font-size: 2rem;
+        font-weight: bold;
+        color: #7c3aed;
+        margin-bottom: 1.5rem;
+      }
+
+      .skills span {
+        display: inline-block;
+        background-color: #7c3aed;
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 9999px;
+        margin: 0.25rem;
+      }
+
+      .projects-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      .project {
+        background-color: #ede9fe;
+        padding: 1.5rem;
+        border-radius: 0.5rem;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      }
+
+      .project h3 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+      }
+
+      .contact a {
+        color: #7c3aed;
+        text-decoration: underline;
+      }
+
+      footer {
+        background-color: #ddd6fe;
+        color: #5b21b6;
+        padding: 1rem;
+        font-size: 0.875rem;
+        text-align: center;
+      }
+
+      @keyframes slideInDown {
+        0% { transform: translateY(-100px); opacity: 0; }
+        100% { transform: translateY(0); opacity: 1; }
+      }
+
+      @keyframes typing {
+        from { width: 0 }
+        to { width: 100% }
+      }
+
+    </style>
+  </head>
+  <body>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <img src="{% static 'profile.jpg' %}" alt="Nikhil Maharana" class="profile-img" />
+      <h1 class="title">HELLO</h1>
+      <div class="typewriter">
+        <h1>I'm Nikhil Maharana</h1>
+      </div>
+      <p class="description">
+        Full-Stack Developer & Future AI Engineer | Turning code into smart reality
+      </p>
+    </section>
+
+    <!-- ABOUT ME -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p class="description">I’m an MCA student passionate about building intelligent systems. With skills in Python, Django, and AI/ML, I create practical solutions and aim to build an AI like JARVIS one day.</p>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills" style="background-color:#f5f3ff">
+      <h2>Skills</h2>
+      <div>
+        <span>Python</span>
+        <span>Django</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Java</span>
+        <span>SQL</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-container">
+        <div class="project">
+          <h3>FinXpert</h3>
+          <p>AI-powered financial insights platform that analyzes and visualizes Indian economy data.</p>
+        </div>
+        <div class="project">
+          <h3>AI Career Bot</h3>
+          <p>A chatbot built using Django and NLP that guides students on the right career paths.</p>
+        </div>
+        <div class="project">
+          <h3>River Leaf Game</h3>
+          <p>A relaxing endless game where a leaf floats down a river avoiding obstacles. Built for Android.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" style="background-color:#f5f3ff">
+      <h2>Contact Me</h2>
+      <p class="description">Feel free to reach out via email or connect on LinkedIn/GitHub:</p>
+      <p>Email: <a href="mailto:nikhil@example.com">nikhil@example.com</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/nikhilmaharana">linkedin.com/in/nikhilmaharana</a></p>
+      <p>GitHub: <a href="https://github.com/nikhilmaharana">github.com/nikhilmaharana</a></p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2025 Nikhil Maharana. All rights reserved.
+    </footer>
+  </body>
+</html>
